@@ -1,0 +1,7 @@
+{
+  "name": "Typogram",
+  "description": "A high-performance typing platform featuring contests, certification, AI assistance, and multi-role dashboards.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
